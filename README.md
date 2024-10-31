@@ -2,7 +2,7 @@
 
 Building a clone of this website [SHOP Polymer](https://shop.polymer-project.org/). 
 
-## Using HTMl,CSS,JavaScript
+**Using HTMl,CSS,JavaScript**
 
 ### This website should has 5 pages:
 1. Home Page
