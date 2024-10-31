@@ -1,0 +1,235 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;1,700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Roboto", "Noto", sans-serif;
+  background-color: #ffffff;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 1.1rem;
+  z-index: 1;
+}
+
+.shop-heading {
+  font-size: 1rem;
+  font-weight: 800;
+  color: #212121;
+}
+
+li a {
+  color: #757575;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:visited {
+  color: #212121;
+}
+
+svg a {
+  color: #212121;
+}
+
+li {
+  list-style: none;
+}
+
+.nav-items {
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: 2rem 7rem 0rem 1rem;
+  z-index: 9999;
+  background-color: #ffffff;
+  height: 100%;
+  font-size: 0.85rem;
+  line-height: 1.4rem;
+}
+
+.menu-icon,
+.cart {
+  cursor: pointer;
+}
+
+.nav-items li {
+  margin-bottom: 1rem;
+}
+
+.nav-items li a {
+  color: #757575;
+  font-size: 0.89rem;
+}
+
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+}
+
+.cart {
+  position: relative;
+}
+
+.cart::before {
+  content: "4";
+  color: #ffffff;
+  text-align: center;
+  display: grid;
+  place-items: center;
+  font-size: 0.75rem;
+  position: absolute;
+  bottom: 55%;
+  left: 60%;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: #172c50;
+}
+
+.hide {
+  display: none;
+}
+
+.home {
+  position: relative;
+  max-width: fit-content;
+  margin: auto;
+}
+
+.box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 3.15rem;
+  max-width: 100%;
+}
+
+.section-name {
+  margin: 1.42rem;
+  font-size: 1.05rem;
+}
+
+.box img {
+  min-height: 15rem;
+  max-width: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.tshirts {
+  display: flex;
+  flex-direction: row;
+}
+
+.tshirts-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ladies-shirts img {
+  object-fit: contain;
+}
+
+.shop-now {
+  background: transparent;
+  border: 2px solid #212121;
+  padding: 0.6rem 2rem;
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+footer {
+  background-color: #212121;
+  color: #ffffff;
+  padding: 1.2rem;
+  text-align: center;
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+
+  .box img {
+    min-height: 20rem;
+  }
+
+  .section-name {
+    margin: 1.9rem;
+  }
+
+  .header {
+    position: relative;
+    height: 5.2rem;
+    align-items: flex-start;
+    margin: 1.5rem;
+  }
+
+  .menu-icon {
+    display: none;
+  }
+
+  .nav-items {
+    display: flex;
+    z-index: -1;
+    position: absolute;
+    margin: 0;
+    padding: 0;
+    top: initial;
+    left: initial;
+    bottom: 0;
+    justify-content: center;
+    height: fit-content;
+    width: 100%;
+    gap: 2rem;
+  }
+
+  .nav-items li {
+    margin-bottom: 0;
+  }
+
+  .nav-items li a {
+    color: #212121;
+  }
+
+}
+
+@media screen and (min-width: 1440px) {
+
+  .home {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .box {
+    display: flex;
+    justify-content: center;
+    max-width: 85%;
+  }
+}
+
+@media screen and (min-width: 1700px) {
+  .home {
+    margin: 0 20%;
+  }
+
+}
