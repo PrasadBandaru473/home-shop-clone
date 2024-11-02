@@ -20,11 +20,11 @@ body {
   justify-content: space-between;
   align-items: center;
   z-index: 1;
-  margin: 1rem;
+  margin: 2rem;
 }
 
 .shop-heading {
-  font-size: 1rem;
+  font-size: 1.05rem;
   font-weight: 800;
   color: #212121;
 }
@@ -62,7 +62,7 @@ li {
 }
 
 .menu-icon,
-.cart,.shop-now {
+.cart,.shop-now,.remove-item-mobile,.remove-item-desktop {
   cursor: pointer;
 }
 
@@ -132,7 +132,8 @@ li {
 
 .section-name {
   margin: 1.42rem;
-  font-size: 1.05rem;
+  font-size: 1.2rem;
+  font-weight:400;
 }
 
 .box img {
@@ -160,7 +161,7 @@ li {
 .shop-now {
   background: transparent;
   border: 2px solid #212121;
-  padding: 0.6rem 2rem;
+  padding: 0.6rem 2.5rem;
   text-align: center;
   font-size: 1rem;
   font-weight: 400;
@@ -186,9 +187,9 @@ footer {
 
   .header {
     position: relative;
-    height: 5.2rem;
     align-items: flex-start;
     margin: 1.5rem;
+    min-height: 5.2rem;
   }
 
   .menu-icon {

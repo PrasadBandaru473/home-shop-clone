@@ -4,9 +4,10 @@
   padding: 0;
 }
 
-header {
-    max-height: 3.5rem;
+.header {
+  height: fit-content;
 }
+
 
 .cart-home {
   color: #757575;
@@ -14,14 +15,14 @@ header {
   flex-direction: column;
   align-items: center;
   width: fit-content;
-  margin-top: 1.5rem;
   min-height: 100vh;
   width: 100%;
 }
 
 .cart-home-wrapper {
-    min-width: min(100%,60rem);
+    min-width: min(100%,62.3rem);
     padding: 1rem;
+    padding-top: 0;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -34,11 +35,13 @@ header {
   align-items: center;
   line-height: 1.7rem;
   margin-bottom: 2rem;
+  margin-bottom: 0;
 }
 
 .cart-heading {
   color: #212121;
   font-weight: 400;
+  font-size: 1.09rem;
 }
 
 .cart-items-count {
@@ -47,7 +50,7 @@ header {
 
 .item {
   display: flex;
-  padding: 1rem;
+  padding: 0.7rem 2rem;
   width: 100%;
 }
 
@@ -58,8 +61,12 @@ header {
 }
 
 .item img {
-  width: 4rem;
-  height: 100%;
+  width: 4.75rem;
+  object-fit: contain;
+}
+
+.item1 {
+  padding-top: 2rem;
 }
 
 .item-box {
@@ -73,6 +80,7 @@ header {
 .item-name {
   width: fit-content;
   color: #212121;
+  font-size: 0.9rem;
 }
 .item-details {
   display: flex;
@@ -85,13 +93,26 @@ header {
   font-size: 0.9rem;
 }
 
+.select {
+  position: relative;
+  width: 4rem;
+}
+
 select {
   background: none;
   border: none;
   color: #757575;
   padding: 0.5rem;
+  position: absolute;
+  width: 100%;
+  text-align: end;
 }
 
+
+.select {
+  display: flex;
+  align-items: center;
+}
 .remove-item {
   align-self: self-end;
 }
@@ -131,28 +152,26 @@ select {
 
 
 @media screen and (min-width: 768px) {
-  .nav-bar {
-    opacity: 0;
-    width: 0;
-    height: 0;
-  }
 
-  .item img {
-    width: 4.5rem;
+  .nav-bar ul, .nav-bar ul li a {
+    max-width: 0;
+    max-height: 0;
+    font-size: 0;
   }
 
   .item-box {
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
-    padding: 0 1rem;
+    padding: 0 1.5rem;
   }
   .item-details {
     align-self: auto;
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 3rem;
+    gap: 4.95rem;
+    /* padding: 3rem; */
   }
   .remove-item-desktop {
     display: inline;
