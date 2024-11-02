@@ -78,7 +78,7 @@
 }
 
 .item-name {
-  width: fit-content;
+  min-width: fit-content;
   color: #212121;
   font-size: 0.9rem;
 }
@@ -188,7 +188,7 @@ select {
   }
 
   .select,.item-price,.size{
-    margin-left: 5rem;
+    /* margin-left: 5rem; */
   }
 
   .item-price {
