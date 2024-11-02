@@ -11,12 +11,16 @@ body {
   background-color: #ffffff;
 }
 
+.overlay-no-scrolling {
+  overflow: hidden;
+}
+
 .header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin: 1.1rem;
   z-index: 1;
+  margin: 1rem;
 }
 
 .shop-heading {
@@ -58,7 +62,7 @@ li {
 }
 
 .menu-icon,
-.cart {
+.cart,.shop-now {
   cursor: pointer;
 }
 
@@ -111,14 +115,19 @@ li {
   position: relative;
   max-width: fit-content;
   margin: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 
 .box {
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
   margin-bottom: 3.15rem;
-  max-width: 100%;
+  width: min(100%, 1440px);
 }
 
 .section-name {
@@ -128,9 +137,8 @@ li {
 
 .box img {
   min-height: 15rem;
-  max-width: 100%;
   object-fit: cover;
-  display: block;
+  width: 100%;
 }
 
 .tshirts {
@@ -141,6 +149,7 @@ li {
 .tshirts-box {
   display: flex;
   flex-direction: column;
+  justify-content: center;
   align-items: center;
 }
 
@@ -166,9 +175,9 @@ footer {
 }
 
 @media screen and (min-width: 768px) {
-
   .box img {
     min-height: 20rem;
+    max-width: 100%;
   }
 
   .section-name {
@@ -208,28 +217,18 @@ footer {
   .nav-items li a {
     color: #212121;
   }
-
 }
 
-@media screen and (min-width: 1440px) {
-
-  .home {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-  }
-
-  .box {
-    display: flex;
-    justify-content: center;
-    max-width: 85%;
+@media screen and (max-width:320px) {
+  .shop-now {
+    margin: 1rem;
+    padding: 0.5rem 1rem;
   }
 }
 
-@media screen and (min-width: 1700px) {
-  .home {
-    margin: 0 20%;
+@media screen and (min-width:2000px) {
+  footer {
+    position: absolute;
+    bottom: 0;
   }
-
 }

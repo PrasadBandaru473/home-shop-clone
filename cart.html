@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="cart.css">
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+    <title>Home - SHOP - Clone</title>
+</head>
+
+<body>
+
+    <!-- Overlay for the menu in mobile -->
+    <div class="overlay hide"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-bar" id="nav-bar">
+            <svg class="menu-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-menu">
+                <line x1="4" x2="20" y1="12" y2="12" />
+                <line x1="4" x2="20" y1="6" y2="6" />
+                <line x1="4" x2="20" y1="18" y2="18" />
+            </svg>
+            <ul class="nav-items hide">
+                <li><a href="mens-outerwear.html">Men's Outerwear</a></li>
+                <li><a href="ladies-outerwear.html">Ladies Outerwear</a></li>
+                <li><a href="mens-tshirts.html">Men's T-Shirts</a></li>
+                <li><a href="mens-tshirts.html">Ladies T-Shirts</a></li>
+            </ul>
+        </nav>
+        <a class="shop-heading" href="index.html">S H O P</a>
+        <div class="cart"><svg class="svg-cart" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" class="lucide lucide-shopping-cart">
+                <a href="cart.html">
+                    <circle cx="8" cy="21" r="1" />
+                    <circle cx="19" cy="21" r="1" />
+                    <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12" />
+                </a>
+            </svg></div>
+    </header>
+
+
+
+    <!-- CART -->
+
+
+    <section class="cart-home">
+    <div class="cart-home-wrapper">
+
+        <div class="heading-div">
+            <h4 class="cart-heading">Your Cart</h4>
+            <h5 class="cart-items-count">(4 items)</h5>
+        </div>
+        <div class="item1 item">
+            <img src="/images/mens-outwear-images/10-15068B.jpg" alt="item-image">
+            <div class="item-box">
+                <div class="item-name-flex">
+                    <p class="item-name">Men's Tech Shell Full-Zip</p>
+                    <svg class="remove-item-mobile" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                    fill="none" stroke="#757575" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                    class="lucide lucide-x">
+                                    <path d="M18 6 6 18" />
+                                    <path d="m6 6 12 12" />
+                                </svg>
+                </div>
+                <div class="item-details">
+                    <div class="select"><label for="quantity">Qty:</label>
+                        <select name="numbers" id="quantity">
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                            <option value="6">6</option>
+                            <option value="7">7</option>
+                            <option value="8">8</option>
+                            <option value="9">9</option>
+                            <option value="10">10</option>
+                            <option value="11">11</option>
+                            <option value="12">12</option>
+                        </select>
+                    </div>
+                    <p class="size">Size: M</p>
+                    <div class="item-price">$50.20</div>
+                    <svg class="remove-item-desktop" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                        stroke="#757575" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x">
+                        <path d="M18 6 6 18" />
+                        <path d="m6 6 12 12" />
+                    </svg>
+                </div>
+
+            </div>
+        </div>
+
+
+
+        <div class="item1 item">
+            <img src="/images/ladies-outwear-images/10-24097B.jpg" alt="item-image">
+            <div class="item-box">
+                <div class="item-name-flex">
+                    <p class="item-name">Ladies Sonoma Hybrid Knit Jacket</p>
+                    <svg class="remove-item-mobile" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                    fill="none" stroke="#757575" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                    class="lucide lucide-x">
+                                    <path d="M18 6 6 18" />
+                                    <path d="m6 6 12 12" />
+                                </svg>
+                </div>
+                <div class="item-details">
+                    <div class="select"><label for="quantity">Qty:</label>
+                        <select name="numbers" id="quantity">
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                            <option value="6">6</option>
+                            <option value="7">7</option>
+                            <option value="8">8</option>
+                            <option value="9">9</option>
+                            <option value="10">10</option>
+                            <option value="11">11</option>
+                            <option value="12">12</option>
+                        </select>
+                    </div>
+                    <p class="size">Size: M</p>
+                    <div class="item-price">$84.85</div>
+                    <svg class="remove-item-desktop" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                        stroke="#757575" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x">
+                        <path d="M18 6 6 18" />
+                        <path d="m6 6 12 12" />
+                    </svg>
+                </div>
+                
+            </div>
+        </div>
+
+
+        <div class="item1 item">
+            <img src="/images/mens-tshirt-images/10-13239B.jpg" alt="item-image">
+            <div class="item-box">
+                <div class="item-name-flex">
+                    <p class="item-name">Adult Android Superhero T-shirt</p>
+                    <svg class="remove-item-mobile" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                    fill="none" stroke="#757575" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                    class="lucide lucide-x">
+                                    <path d="M18 6 6 18" />
+                                    <path d="m6 6 12 12" />
+                                </svg>
+                </div>
+                <div class="item-details">
+                    <div class="select"><label for="quantity">Qty:</label>
+                        <select name="numbers" id="quantity">
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                            <option value="6">6</option>
+                            <option value="7">7</option>
+                            <option value="8">8</option>
+                            <option value="9">9</option>
+                            <option value="10">10</option>
+                            <option value="11">11</option>
+                            <option value="12">12</option>
+                        </select>
+                    </div>
+                    <p class="size">Size: M</p>
+                    <div class="item-price">$14.95</div>
+                    <svg class="remove-item-desktop" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                        stroke="#757575" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x">
+                        <path d="M18 6 6 18" />
+                        <path d="m6 6 12 12" />
+                    </svg>
+                </div>
+                </div>
+        </div>
+
+
+        <div class="item1 item">
+            <img src="/images/ladies-tshirt-images/10-23179B.jpg" alt="item-image">
+            <div class="item-box">
+                <div class="item-name-flex">
+                    <p class="item-name">Ladies Gmail T-shirt</p>
+                    <svg class="remove-item-mobile" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="#757575" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-x">
+                        <path d="M18 6 6 18" />
+                        <path d="m6 6 12 12" />
+                    </svg>
+                </div>
+                <div class="item-details">
+                    <div class="select"><label for="quantity">Qty:</label>
+                    <select name="numbers" id="quantity">
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                        <option value="6">6</option>
+                        <option value="7">7</option>
+                        <option value="8">8</option>
+                        <option value="9">9</option>
+                        <option value="10">10</option>
+                        <option value="11">11</option>
+                        <option value="12">12</option>
+                    </select></div>
+                    <p class="size">Size: M</p>
+                    <div class="item-price">$16.40</div>
+                    <svg class="remove-item-desktop" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="#757575" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-x">
+                        <path d="M18 6 6 18" />
+                        <path d="m6 6 12 12" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+
+        <div class="checkout-section">
+            <div class="total-amount">Total: &nbsp&nbsp&nbsp&nbsp $166.40</div>
+            <button class="checkout">CHECKOUT</button>
+        </div>
+    </div>
+</section>
+    <script src="script.js"></script>
+</body>
+
+</html>
