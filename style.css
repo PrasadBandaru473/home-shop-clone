@@ -131,7 +131,7 @@ li {
 
 .section-name {
   margin: 1.42rem;
-  font-size: 1.2rem;
+  font-size: 1rem;
   font-weight:400;
 }
 
@@ -196,6 +196,7 @@ footer {
 
   .section-name {
     margin: 1.9rem;
+      font-size: 1.2rem;
   }
 
   .header {

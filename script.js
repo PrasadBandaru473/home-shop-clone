@@ -14,3 +14,21 @@ menuIcon.addEventListener("click", () => {
   overLay.classList.remove("hide");
   body.classList.add("overlay-no-scrolling");
 });
+
+
+const checkbox = document.querySelector("#billing-address");
+let hiddenInputs = document.querySelectorAll('.billing-class');
+// let checked = false;
+checkbox.addEventListener('click', (e) => {
+  if(checkbox.checked) {
+    hiddenInputs.forEach((input) => {
+      input.classList.remove("hidden-inputs");
+      console.log(input.classList);
+    });
+  }else {
+      hiddenInputs.forEach((input) => {
+        input.classList.add("hidden-inputs");
+      });
+  }
+  console.log(checkbox.checked);
+});

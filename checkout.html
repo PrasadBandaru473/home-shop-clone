@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="checkout.css" />
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+    <title>Home - SHOP - Clone</title>
+</head>
+
+<body>
+
+    <!-- Overlay for the menu in mobile -->
+    <div class="overlay hide"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-bar">
+            <svg class="menu-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-menu">
+                <line x1="4" x2="20" y1="12" y2="12" />
+                <line x1="4" x2="20" y1="6" y2="6" />
+                <line x1="4" x2="20" y1="18" y2="18" />
+            </svg>
+            <ul class="nav-items hide">
+                <li><a href="mens-outerwear.html">Men's Outerwear</a></li>
+                <li><a href="ladies-outerwear.html">Ladies Outerwear</a></li>
+                <li><a href="mens-tshirts.html">Men's T-Shirts</a></li>
+                <li><a href="mens-tshirts.html">Ladies T-Shirts</a></li>
+            </ul>
+        </nav>
+        <a class="shop-heading" href="index.html">S H O P</a>
+        <div class="cart"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" class="lucide lucide-shopping-cart">
+                <a href="cart.html">
+                    <circle cx="8" cy="21" r="1" />
+                    <circle cx="19" cy="21" r="1" />
+                    <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12" />
+                </a>
+            </svg></div>
+    </header>
+
+
+
+
+    <!-- Men's Outerwear -->
+
+    <section class="home">
+        <div class="checkout-heading-div">
+            <div class="checkout-heading">Checkout</div>
+            <div class="checkout-heading-matter">Shop is a demo app - form data will not be sent</div>
+        </div>
+        <form action="form.js" class="checkout-form">
+            <div class="left-form-desktop"><label for="account-info" class="Account-information">Account
+                    Information</label>
+                <input type="email" placeholder="Email">
+                <input type="tel" name="telephone" id="mobile-number" placeholder="Phone Number">
+                <label for="shipping-address" class="shipping-address">Shipping Address</label>
+                <input type="text" name="" id="" placeholder="Address">
+                <input type="text" name="" id="" placeholder="City">
+                <div class="state-box">
+                    <input type="text" placeholder="State/Province" class="state">
+                    <input type="number" placeholder="Zip/Postal Code" class="pincode">
+                </div>
+                <label for="country" class="country">Country</label>
+                <select name="country" id="country">
+                    <option value="United States">United States</option>
+                    <option value="United Kingdom">United Kingdom</option>
+                    <option value="India">India</option>
+                </select>
+                <div class="checkbox-container">
+                    <label for="billing-address" class="checkbox-label">Billing address</label>
+                    <div class="checkbox">
+                        <label for="billing-address" class="custom-checkbox">
+                            <input type="checkbox" name="billing-address" id="billing-address" class="checkbox">
+                            <span class="checkbox-indicator"></span>
+                            <p class="billing-matter">Use different billing address</p>
+                        </label>
+                    </div>
+
+
+                </div>
+                <input type="text" name="" id="" placeholder="Address" class="hidden-inputs billing-class">
+                <input type="text" name="" id="" placeholder="City" class="hidden-inputs billing-class">
+                <div class="state-box" class="hidden-inputs billing-class">
+                    <input type="text" placeholder="State/Province" class="state hidden-inputs billing-class">
+                    <input type="number" placeholder="Zip/Postal Code" class="pincode hidden-inputs billing-class">
+                </div>
+            </div>
+            <div class="right-form-desktop">
+                <label for="payment">Payment Method</label>
+                <input type="text" name="card-name" id="card-name" placeholder="Cardholder Name">
+                <input type="number" name="card-number" id="card-number" placeholder="Card Number">
+                <label for="expire-date">Expiry</label>
+                <select placeholder="MM">
+                    <option name="" value="">Jan</option>
+                    <option name="January" value="Jan">January</option>
+                    <option name="February" value="Feb">February</option>
+                    <option name="March" value="Mar">March</option>
+                    <option name="April" value="Apr">April</option>
+                    <option name="May" value="May">May</option>
+                    <option name="June" value="Jun">June</option>
+                    <option name="July" value="Jul">July</option>
+                    <option name="August" value="Aug">August</option>
+                    <option name="September" value="Sep">September</option>
+                    <option name="October" value="Oct">October</option>
+                    <option name="November" value="Nov">November</option>
+                    <option name="December" value="Dec">December</option>
+                </select>
+                <select class="form-select" id="year" name="year">
+                    <option value="">year</option>
+                    <option value="2016">2016</option>
+                    <option value="2017">2017</option>
+                    <option value="2018">2018</option>
+                    <option value="2019">2019</option>
+                    <option value="2020">2020</option>
+                    <option value="2021">2021</option>
+                    <option value="2022">2022</option>
+                    <option value="2023">2023</option>
+                    <option value="2024">2024</option>
+                    <option value="2025">2025</option>
+                    <option value="2026">2026</option>
+                </select>
+                <input type="text" placeholder="CVV">
+
+                <div class="order-summary">
+                    <div class="order-summary-heading">Order Summary</div>
+                    <div class="each-order">
+                        <p class="order-name">Green Flex Fleece Zip Hoodie
+                        </p>
+                        <p class="price">$45.65
+                        </p>
+                    </div>
+                    <div class="each-order">
+                        <p class="order-name">Ladies Modern Stretch Full Zip
+                        </p>
+                        <p class="price">$41.60
+                        </p>
+                    </div>
+                    <div class="each-order">
+                        <p class="order-name">YouTube Organic Cotton T-Shirt - Grey
+                        </p>
+                        <p class="price">$14.75
+                        </p>
+                    </div>
+                    <div class="each-order">
+                        <p class="order-name">Ladies Chrome T-Shirt
+                        </p>
+                        <p class="price">$13.30
+                        </p>
+                    </div>
+                    <div class="total">
+                        <p class="total-name">Total</p>
+                        <p class="total-price">$115.30</p>
+                    </div>
+                </div>
+            </div>
+        </form>
+        <div class="checkout-section">
+            <button class="Button-checkout-cart">ADD TO CART</button>
+        </div>
+    </section>
+    <footer>Made by Prasad Bandaru | Copyright &copy;</footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
