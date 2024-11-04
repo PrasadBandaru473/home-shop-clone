@@ -43,7 +43,7 @@ html {
 .cart-heading {
   color: #212121;
   font-weight: 400;
-  font-size: 0.9rem;
+  font-size: 1.1rem;
 }
 
 .cart-items-count {
@@ -65,7 +65,7 @@ html {
 }
 
 .item img {
-  width: 4rem;
+  width: 4.3rem;
   object-fit: contain;
 }
 
@@ -74,11 +74,12 @@ html {
   flex-direction: column;
   justify-content: space-between;
   width: 100%;
+  padding: 0.1rem;
 }
 
 .item-name {
   color: #212121;
-  font-size: 0.8rem;
+  font-size: 0.9rem;
   width: 80%;
   overflow: hidden;
   white-space: nowrap;
