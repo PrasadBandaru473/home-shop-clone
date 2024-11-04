@@ -4,10 +4,15 @@
   padding: 0;
 }
 
-.header {
-  height: fit-content;
+html {
+  max-width: 100vw;
 }
 
+.header {
+  height: fit-content;
+  margin-top: 1.5rem;
+  margin-bottom: 0.9rem;
+}
 
 .cart-home {
   color: #757575;
@@ -20,12 +25,11 @@
 }
 
 .cart-home-wrapper {
-    min-width: min(100%,60rem);
-    padding: 1rem;
-    padding-top: 0;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
+  min-width: min(100%, 60rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.6rem;
 }
 
 .heading-div {
@@ -33,26 +37,25 @@
   flex-direction: column;
   justify-content: space-between;
   align-items: center;
-  line-height: 1.7rem;
-  margin-bottom: 2rem;
-  margin-bottom: 0;
+  line-height: 1.5rem;
 }
 
 .cart-heading {
   color: #212121;
   font-weight: 400;
-  font-size: 1.09rem;
+  font-size: 0.9rem;
 }
 
 .cart-items-count {
   font-weight: 400;
+  font-size: 0.74rem;
 }
 
 .item {
   display: flex;
   align-items: center;
   width: 100%;
-  margin: 0.7rem 1rem;
+  padding: 1rem 0rem;
 }
 
 .item-name-flex {
@@ -62,13 +65,8 @@
 }
 
 .item img {
-  width: 4.5rem;
+  width: 4rem;
   object-fit: contain;
-  padding: 0.1rem 0;
-}
-
-.item1 {
-  margin-top: 2rem;
 }
 
 .item-box {
@@ -79,9 +77,12 @@
 }
 
 .item-name {
-  min-width: fit-content;
   color: #212121;
-  font-size: 0.9rem;
+  font-size: 0.8rem;
+  width: 80%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
 }
 .item-details {
   display: flex;
@@ -91,46 +92,37 @@
   gap: 1rem;
   color: #757575;
   font-weight: 400;
-  font-size: 0.9rem;
+  font-size: 0.86rem;
   margin-top: 1rem;
 }
 
-
-select {
-  background: none;
-  border: none;
-  color: #757575;
-  font-size: 1rem;
-  position: absolute;
-  width: 100%;
-  text-align: end;
-  appearance: none;
-  outline: none;
-  padding: 1rem;
+label {
+  padding-right: 1rem;
 }
 
+select {
+  outline: none;
+  appearance: none;
+  background-color: transparent;
+  border: none;
+  font-size: 1rem;
+  padding-right: 0.8rem;
+}
 
 .select {
-  display: flex;
-  align-items: center;
   position: relative;
-  width: 4rem;
 }
 
 .select::after {
-  content: '';
+  content: "";
   position: absolute;
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 4px solid #757575;
+  top: 25%;
   right: 0;
-  width: 0; 
-  height: 0; 
-  border-left: 5px solid transparent;
-  border-right: 5px solid transparent;
-  border-top: 5px solid #757575;
-}
-
-
-.remove-item-mobile {
-  align-self: self-start;
 }
 
 .remove-item-desktop {
@@ -143,38 +135,26 @@ select {
   margin: 1.5rem 0;
   text-align: end;
   font-weight: 700;
-  font-size: 0.95rem;
-  padding-right: 1rem;
+  font-size: 0.85rem;
 }
-.checkout {
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  background-color: #172c50;
-  color: #ffffff;
-  border: none;
-  padding: 1.5rem;
-  font-size: 1.05rem;
-  text-align: center;
-  cursor: pointer;
-}
-
-
 
 @media screen and (min-width: 768px) {
-
-  .nav-bar ul, .nav-bar ul li a {
+  .nav-bar ul,
+  .nav-bar ul li a {
     max-width: 0;
     max-height: 0;
     font-size: 0;
+  }
+
+  .item-name {
+    overflow: visible;
   }
 
   .item-box {
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
-    padding: 0 1.5rem;
+    /* padding: 0 1.5rem; */
   }
   .item-details {
     align-self: auto;
@@ -193,7 +173,7 @@ select {
     display: none;
   }
 
-  .checkout {
+  .Button-checkout-cart {
     position: static;
     width: fit-content;
     height: fit-content;
@@ -217,32 +197,17 @@ select {
   }
 }
 
-@media screen and (max-width:320px) {
-    .cart-home,.cart-home-wrapper {
-        padding: 0.1rem;
-    }
+@media screen and (max-width: 320px) {
 
-    .item-details {
-        align-self: flex-start;
-        display: flex;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 0.1rem;
-        padding: 0.1rem;
-    }
-
-    select {
-        padding: 0;
-    }
-    .item-box {
-        padding: 0.2rem;
-    }
-
-    .size,.item-price,select {
-        padding: 0.125rem;
-    }
-
-    select {
-      width: 70%;
-    }
+  .item-details {
+    align-self: flex-start;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.2rem;
+    margin-top: 0.5rem;
+  }
+  .item-box {
+    padding-left: 0.8rem;
+  }
 }

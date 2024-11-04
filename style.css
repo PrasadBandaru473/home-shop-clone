@@ -4,6 +4,8 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+  color:#757575;
+
 }
 
 body {
@@ -165,6 +167,20 @@ li {
   text-align: center;
   font-size: 1rem;
   font-weight: 400;
+}
+
+.Button-checkout-cart {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #172c50;
+  color: #ffffff;
+  border: none;
+  padding: 1.325rem;
+  font-size: 1.05rem;
+  text-align: center;
+  cursor: pointer;
 }
 
 footer {
