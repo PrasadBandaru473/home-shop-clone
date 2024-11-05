@@ -4,6 +4,10 @@
   padding: 0;
 }
 
+.shop-heading {
+  color: #212121 !important;
+}
+
 body {
   width: 100vw;
 }
