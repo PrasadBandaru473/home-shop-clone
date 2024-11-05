@@ -179,7 +179,7 @@ footer {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 4rem;
+    gap: 4.5rem;
     margin-top: 0;
   }
   .remove-item-desktop {
