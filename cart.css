@@ -4,9 +4,10 @@
   padding: 0;
 }
 
-html {
-  max-width: 100vw;
-}
+  .shop-heading {
+    color: #212121 !important;
+  }
+
 
 .header {
   height: fit-content;
@@ -19,8 +20,6 @@ html {
   display: flex;
   flex-direction: column;
   align-items: center;
-  width: fit-content;
-  min-height: 100vh;
   width: 100%;
 }
 
@@ -44,11 +43,6 @@ html {
   color: #212121;
   font-weight: 400;
   font-size: 1.1rem;
-}
-
-.cart-items-count {
-  font-weight: 400;
-  font-size: 0.74rem;
 }
 
 .item {
@@ -140,6 +134,17 @@ select {
   font-size: 0.85rem;
 }
 
+a:visited {
+    color:#ffffff;
+  }
+
+footer {
+  position: absolute;
+  bottom: 0;
+  visibility: hidden;
+}
+
+
 @media screen and (min-width: 768px) {
   .nav-bar ul,
   .nav-bar ul li a {
@@ -147,6 +152,11 @@ select {
     max-height: 0;
     font-size: 0;
   }
+
+  .cart {
+    margin-right: 1rem;
+  }
+
 
   .item-name {
     overflow: visible;
@@ -156,7 +166,7 @@ select {
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
-    /* padding: 0 1.5rem; */
+    padding: 0 0.5rem;
   }
   .item-details {
     align-self: auto;
@@ -179,12 +189,15 @@ select {
     position: static;
     width: fit-content;
     height: fit-content;
-    color: #212121;
+    color: #ffffff;
     border: 2px solid #172c50;
     background-color: #ffffff;
     padding: 0.5rem 2.8rem;
     font-size: 1rem;
+    
   }
+  
+  
 
   .checkout-section {
     display: flex;
@@ -196,6 +209,15 @@ select {
 
   .item-details-mobile {
     display: none;
+  }
+  a:visited {
+    color: #212121;
+  }
+
+  footer {
+    position: absolute;
+    bottom: 0;
+    visibility: visible;
   }
 }
 

@@ -1,9 +1,10 @@
+const error = document.querySelector(".error");
 const menuIcon = document.querySelector(".menu-icon");
 const sideBar = document.querySelector(".nav-items");
 const overLay = document.querySelector(".overlay");
 const body = document.querySelector("body");
 document.addEventListener("click", (e) => {
-   if(!e.target.classList.contains("overlay")) return;
+  if (!e.target.classList.contains("overlay")) return;
   sideBar.classList.add("hide");
   overLay.classList.add("hide");
   body.classList.remove("overlay-no-scrolling");
@@ -15,74 +16,85 @@ menuIcon.addEventListener("click", () => {
   body.classList.add("overlay-no-scrolling");
 });
 
-
 const checkbox = document.querySelector("#billing-address");
-let hiddenInputs = document.querySelectorAll('.billing-class');
+let hiddenInputs = document.querySelectorAll(".billing-class");
 // let checked = false;
-checkbox.addEventListener('click', (e) => {
-  if(checkbox.checked) {
+checkbox.addEventListener("click", (e) => {
+  if (checkbox.checked) {
     hiddenInputs.forEach((input) => {
       input.classList.remove("hidden-inputs");
-      console.log(input.classList);
     });
-  }else {
-      hiddenInputs.forEach((input) => {
-        input.classList.add("hidden-inputs");
-      });
+  } else {
+    hiddenInputs.forEach((input) => {
+      input.classList.add("hidden-inputs");
+    });
   }
 });
 
-
-
-
-
-
 function checkValidation() {
-  let formName = document.querySelector("#name").value.trim();
-  let nameError = document.querySelector(".name-error");
-  let formAddress = document.querySelector("#email").value.trim();
-  let emailError = document.querySelector(".email-error");
-  let formNumber = document.querySelector("#phone").value.trim();
-  let numberError = document.querySelector(".number-error");
-  let name = document.querySelector("#name");
-  let address = document.querySelector("#email");
-  let phone = document.querySelector("#phone");
-  let result = true;
-  if (formName === "") {
-    handleError(name, nameError);
-    result = false;
+  const emailInput = document.querySelector("#email");
+  if (emailInput.value === "" || !isEmail(emailInput.value)) {
+    handleError(emailInput);
   } else {
-    handleSucess(name, nameError);
+    handleSucess(emailInput);
   }
 
-  if (formAddress === "") {
-    handleError(address, emailError);
-    result = false;
-  } else if (!isEmail(formAddress)) {
-    handleError(address, emailError);
-    emailError.innerText = "Not a Valid Email";
-    result = false;
+  const TelephoneInput = document.querySelector("#mobile-number");
+  if (
+    TelephoneInput.value === "" ||
+    isNaN(TelephoneInput.value) ||
+    TelephoneInput.value.length < 10
+  ) {
+    handleError(TelephoneInput);
   } else {
-    handleSucess(address, emailError);
+    handleSucess(TelephoneInput);
   }
 
-  if (formNumber === "") {
-    handleError(phone, numberError);
-    result = false;
+  const shippingAddress = document.querySelector("#shipping-address");
+  const shippingCity = document.querySelector("#shipping-city");
+  const shippingState = document.querySelector("#shipping-state");
+  const shippingPinCode = document.querySelector("#shipping-pincode");
+  const billingAddress = document.querySelector("#billing-address-input");
+  const billingCity = document.querySelector("#billing-city-input");
+  const billingState = document.querySelector("#billing-state");
+  const billingPinCode = document.querySelector("#billing-pincode");
+  isAddress(shippingAddress);
+  isCityOrState(shippingCity);
+  isCityOrState(shippingState);
+  isPincode(shippingPinCode);
+  isAddress(billingAddress);
+  isCityOrState(billingCity);
+  isCityOrState(billingState);
+  isPincode(billingPinCode);
+  console.log(billingAddress);
+  console.log(billingCity);
+
+  const cvv = document.querySelector("#cvv");
+
+  if (cvv.value == "" || isNaN(cvv.value) || cvv.value.length != 3) {
+    handleError(cvv);
   } else {
-    handleSucess(phone, numberError);
+    handleSucess(cvv);
   }
-  return result;
+
+  const cardNumber = document.querySelector("#card-number");
+  const cardName = document.querySelector("#card-name");
+  isAddress(cardName);
+  if(cardNumber.value === '' || isNaN(cardNumber.value) || cardNumber.value.length != 16) {
+    handleError(cardNumber)
+  }else {
+    handleSucess(cardNumber);
+  }
 }
 
-function handleError(element, errorElement) {
-  errorElement.style.display = "inline";
-  element.classList.add("error-line");
+function handleError(element) {
+  element.parentElement.childNodes[5].style.visibility = "visible";
+  element.parentElement.childNodes[3].style.color = "#dd2c00";
 }
 
-function handleSucess(element, errorElement) {
-  errorElement.style.display = "none";
-  element.classList.remove("error-line");
+function handleSucess(element) {
+  element.parentElement.childNodes[5].style.visibility = "hidden";
+  element.parentElement.childNodes[3].style.color = "#757575";
 }
 
 function isEmail(email) {
@@ -91,36 +103,69 @@ function isEmail(email) {
   );
 }
 
-
-const emailLabel = document.querySelector(".Account-information");
-const emailInput = document.querySelector("#email");
-const TelephoneInput = document.querySelector("#mobile-number");
-const shippingAddressLabel = document.querySelector(".shipping-address");
-const shippingAddress = document.querySelector("#shipping-address");
-const shippingCity = document.querySelector("#shipping-city");
-const shippingState = document.querySelector("#shipping-state");
-const shippingPinCode = document.querySelector("#shipping-pincode");
-const billingAddressLabel = document.querySelector(".billing-address");
-const billingAddress = document.querySelector("#billing-address");
-const billingCity = document.querySelector("#shipping-city");
-const billingState = document.querySelector("#billing-state");
-const billingPinCode = document.querySelector("#billing-pincode");
-const CVVLabel = document.querySelector("#cvv");
-
-
-let checkoutForm = document.querySelector(".checkout-form");
-checkoutForm.addEventListener('submit', (e) => {
+const checkoutForm = document.querySelector(".checkout-form");
+checkoutForm.addEventListener("change", (e) => {
+  if(e.target.classList.contains("checkbox-change")) return;
+  checkValidation();
+  e.preventDefault();
+});
+checkoutForm.addEventListener("submit", (e) => {
+  checkValidation();
   e.preventDefault();
 });
 
+function isAddress(element) {
+  if (
+    element.value === "" ||
+    !isNaN(element.value) ||
+    element.value.length < 5
+  ) {
+    handleError(element);
+  } else {
+    handleSucess(element);
+  }
+}
+
+function isCityOrState(element) {
+  if (
+    element.value === "" ||
+    !isNaN(element.value) ||
+    element.value.length < 3
+  ) {
+    handleError(element);
+  } else {
+    handleSucess(element);
+  }
+}
+
+function isPincode(element) {
+  if (
+    element.value === "" ||
+    isNaN(element.value) ||
+    element.value.length < 6
+  ) {
+    handleError(element);
+  } else {
+    handleSucess(element);
+  }
+}
 
 const inputs = document.querySelectorAll(".input input");
+
 inputs.forEach((input) => {
-    input.addEventListener('input', () => {
-    if(input.value === "") {
+  input.addEventListener("input", () => {
+    if (input.value === "") {
       input.classList.remove("filled");
-    }else {
+    } else {
       input.classList.add("filled");
     }
   });
-})
+});
+
+window.onload = emptyField;
+
+function emptyField() {
+  inputs.forEach((input) => {
+    input.value = "";
+  });
+}

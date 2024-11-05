@@ -15,6 +15,7 @@ body {
   overflow: hidden;
 }
 
+
 .header {
   display: flex;
   justify-content: space-between;
@@ -68,6 +69,12 @@ li {
   cursor: pointer;
 }
 
+.items-count {
+  font-weight: 400;
+  font-size: 0.74rem;
+  color: #757575;
+}
+
 .nav-items li {
   margin-bottom: 1rem;
 }
@@ -109,9 +116,7 @@ li {
   background-color: #172c50;
 }
 
-.hide {
-  display: none;
-}
+
 
 .home {
   position: relative;
@@ -138,7 +143,7 @@ li {
   font-weight: 400;
 }
 
-.size::after,
+.sizes::after,
 .quantity::after,
 .month::after,
 .year::after,
@@ -152,7 +157,7 @@ li {
   border-top: 5px solid #757575;
   top: 50%;
   bottom: 50%;
-  right: 5%;
+  right: 10%;
   pointer-events: none;
 }
 
@@ -207,6 +212,9 @@ footer {
   padding: 1.2rem;
   text-align: center;
   width: 100%;
+}
+.hide {
+  display: none;
 }
 
 @media screen and (min-width: 768px) {
@@ -271,19 +279,6 @@ footer {
     align-items: center;
     margin: 2rem 0;
   }
-
-  footer {
-    display: block;
-    /* position: absolute;
-    bottom: 0%; */
-  }
-
-  .error {
-    display: none;
-    color: hsl(354, 84%, 57%);
-    font-weight: 600;
-    font-size: 0.8rem;
-  }
 }
 
 @media screen and (max-width: 320px) {
@@ -299,3 +294,5 @@ footer {
     bottom: 0;
   }
 }
+
+

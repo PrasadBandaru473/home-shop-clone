@@ -51,7 +51,7 @@
   position: relative;
 }
 
-.size {
+.sizes {
   border-bottom: 1px solid rgb(209, 200, 200);
   width: 100%;
 }
@@ -74,8 +74,16 @@ select {
   padding-left: 25%;
 }
 
+select:focus {
+  border-bottom: 2px solid #172c50;
+}
+
 select > option {
   color: #212121;
+}
+
+.sizes::after,.quantity::after {
+  right: 2%;
 }
 
 
