@@ -54,24 +54,51 @@
             <div class="checkout-heading">Checkout</div>
             <div class="checkout-heading-matter">Shop is a demo app - form data will not be sent</div>
         </div>
-        <form action="form.js" class="checkout-form">
-            <div class="left-form-desktop"><label for="account-info" class="Account-information">Account
+        <form action="form.js" class="checkout-form" novalidate>
+            <div class="left-form-desktop">
+                <label for="account-info" class="Account-information">Account
                     Information</label>
-                <input type="email" placeholder="Email">
-                <input type="tel" name="telephone" id="mobile-number" placeholder="Phone Number">
-                <label for="shipping-address" class="shipping-address">Shipping Address</label>
-                <input type="text" name="" id="" placeholder="Address">
-                <input type="text" name="" id="" placeholder="City">
-                <div class="state-box">
-                    <input type="text" placeholder="State/Province" class="state">
-                    <input type="number" placeholder="Zip/Postal Code" class="pincode">
+                <div class="input">
+                    <input type="email" id="email">
+                    <p class="label-change">Email</p>
+                    <div class="name-error error">This field is required</div>
                 </div>
-                <label for="country" class="country">Country</label>
-                <select name="country" id="country">
-                    <option value="United States">United States</option>
-                    <option value="United Kingdom">United Kingdom</option>
-                    <option value="India">India</option>
-                </select>
+                <div class="input">
+                    <input type="tel" name="telephone" id="mobile-number">
+                    <p class="label-change">Mobile Number</p>
+                    <div class="name-error error">This field is required</div>
+                </div>
+                <label for="shipping-address" class="shipping-address">Shipping Address</label>
+                <div class="input">
+                    <input type="text" name="" id="shipping-address">
+                    <p class="label-change">Shipping Address</p>
+                    <div class="name-error error">This field is required</div>
+                </div>
+                <div class="input">
+                    <input type="text" name="" id="shipping-city">
+                    <p class="label-change">Shipping City</p>
+                    <div class="name-error error">This field is required</div>
+                </div>
+                <div class="state-box">
+                    <div class="input">
+                        <input type="text" class="shipping-state" id="shipping-state">
+                        <p class="label-change">Shipping State</p>
+                        <div class="name-error error">This field is required</div>
+                    </div>
+                    <div class="input">
+                        <input type="text" class="shipping-pincode" id="shipping-pincode">
+                        <p class="label-change">Zip/Postal code</p>
+                        <div class="name-error error">This field is required</div>
+                    </div>
+                </div>
+                <label for="country" class="country-label">Country</label>
+                <div class="country">
+                    <select name="country" id="country">
+                        <option value="United States">United States</option>
+                        <option value="United Kingdom">United Kingdom</option>
+                        <option value="India">India</option>
+                    </select>
+                </div>
                 <div class="checkbox-container">
                     <label for="billing-address" class="checkbox-label">Billing address</label>
                     <div class="checkbox">
@@ -84,48 +111,80 @@
 
 
                 </div>
-                <input type="text" name="" id="" placeholder="Address" class="hidden-inputs billing-class">
-                <input type="text" name="" id="" placeholder="City" class="hidden-inputs billing-class">
-                <div class="state-box" class="hidden-inputs billing-class">
-                    <input type="text" placeholder="State/Province" class="state hidden-inputs billing-class">
-                    <input type="number" placeholder="Zip/Postal Code" class="pincode hidden-inputs billing-class">
+                <div class="input hidden-inputs billing-class">
+                    <input type="text" name="" id="billing-address" class="hidden-inputs billing-class">
+                    <p class="label-change billing-class hidden-inputs">Billing Address</p>
+                    <div class="name-error error hidden-inputs">This field is required</div>
+                </div>
+                <div class="input billing-class hidden-inputs">
+                    <input type="text" name="" id="billing-city" class="hidden-inputs billing-class">
+                    <p class="label-change billing-class hidden-inputs">Billing City</p>
+                    <div class="name-error error billing-class hidden-inputs">This field is required</div>
+                </div>
+                <div class="state-box billing-class hidden-inputs">
+                    <div class="input">
+                        <input type="text" class="state hidden-inputs billing-class" id="billing-state">
+                        <p class="label-change">Billing State</p>
+                        <div class="name-error error">This field is required</div>
+                    </div>
+                    <div class="input">
+                        <input type="text" class="pincode hidden-inputs billing-class" id="billing-pincode">
+                        <p class="label-change">Zip/Postal code</p>
+                        <div class="name-error error">This field is required</div>
+                    </div>
                 </div>
             </div>
             <div class="right-form-desktop">
                 <label for="payment">Payment Method</label>
-                <input type="text" name="card-name" id="card-name" placeholder="Cardholder Name">
-                <input type="number" name="card-number" id="card-number" placeholder="Card Number">
+                <div class="input">
+                    <input type="text" name="card-name" id="card-name">
+                    <p class="label-change">Cardholder Name</p>
+                    <div class="name-error error">This field is required</div>
+                </div>
+                <div class="input">
+                    <input type="number" name="card-number" id="card-number">
+                    <p class="label-change">Card Number</p>
+                    <div class="name-error error">This field is required</div>
+                </div>
                 <label for="expire-date">Expiry</label>
-                <select placeholder="MM">
-                    <option name="" value="">Jan</option>
-                    <option name="January" value="Jan">January</option>
-                    <option name="February" value="Feb">February</option>
-                    <option name="March" value="Mar">March</option>
-                    <option name="April" value="Apr">April</option>
-                    <option name="May" value="May">May</option>
-                    <option name="June" value="Jun">June</option>
-                    <option name="July" value="Jul">July</option>
-                    <option name="August" value="Aug">August</option>
-                    <option name="September" value="Sep">September</option>
-                    <option name="October" value="Oct">October</option>
-                    <option name="November" value="Nov">November</option>
-                    <option name="December" value="Dec">December</option>
-                </select>
-                <select class="form-select" id="year" name="year">
-                    <option value="">year</option>
-                    <option value="2016">2016</option>
-                    <option value="2017">2017</option>
-                    <option value="2018">2018</option>
-                    <option value="2019">2019</option>
-                    <option value="2020">2020</option>
-                    <option value="2021">2021</option>
-                    <option value="2022">2022</option>
-                    <option value="2023">2023</option>
-                    <option value="2024">2024</option>
-                    <option value="2025">2025</option>
-                    <option value="2026">2026</option>
-                </select>
-                <input type="text" placeholder="CVV">
+                <div class="card-details">
+                    <div class="month">
+                        <select placeholder="MM">
+                            <option name="January" value="Jan">Jan</option>
+                            <option name="February" value="Feb">Feb</option>
+                            <option name="March" value="Mar">Mar</option>
+                            <option name="April" value="Apr">Apr</option>
+                            <option name="May" value="May">May</option>
+                            <option name="June" value="Jun">Jun</option>
+                            <option name="July" value="Jul">Jul</option>
+                            <option name="August" value="Aug">Aug</option>
+                            <option name="September" value="Sep">Sept</option>
+                            <option name="October" value="Oct">Oct</option>
+                            <option name="November" value="Nov">Nov</option>
+                            <option name="December" value="Dec">Dec</option>
+                        </select>
+                    </div>
+                    <div class="year">
+                        <select class="form-select" id="year" name="year">
+                            <option value="2016">2016</option>
+                            <option value="2017">2017</option>
+                            <option value="2018">2018</option>
+                            <option value="2019">2019</option>
+                            <option value="2020">2020</option>
+                            <option value="2021">2021</option>
+                            <option value="2022">2022</option>
+                            <option value="2023">2023</option>
+                            <option value="2024">2024</option>
+                            <option value="2025">2025</option>
+                            <option value="2026">2026</option>
+                        </select>
+                    </div>
+                    <div class="input">
+                        <input type="text" id="cvv">
+                        <p class="label-change">CVV</p>
+                        <div class="name-error error">This field is required</div>
+                    </div>
+                </div>
 
                 <div class="order-summary">
                     <div class="order-summary-heading">Order Summary</div>
@@ -158,11 +217,11 @@
                         <p class="total-price">$115.30</p>
                     </div>
                 </div>
+                <div class="checkout-section">
+                    <button class="Button-checkout-cart">PLACE ORDER</button>
+                </div>
             </div>
         </form>
-        <div class="checkout-section">
-            <button class="Button-checkout-cart">ADD TO CART</button>
-        </div>
     </section>
     <footer>Made by Prasad Bandaru | Copyright &copy;</footer>
     <script src="script.js"></script>

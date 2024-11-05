@@ -78,20 +78,7 @@ select > option {
   color: #212121;
 }
 
-.size::after,
-.quantity::after {
-  content: "";
-  position: absolute;
-  width: 0;
-  height: 0;
-  border-left: 5px solid transparent;
-  border-right: 5px solid transparent;
-  border-top: 5px solid #757575;
-  top: 50%;
-  bottom: 50%;
-  right: 5%;
-  pointer-events: none;
-}
+
 
 .heading-des {
   margin-bottom: 1rem;
@@ -149,29 +136,5 @@ footer {
   .item-name {
     font-size: 1.7rem;
     line-height: 3rem;
-  }
-
-  .Button-checkout-cart {
-    position: static;
-    width: fit-content;
-    height: fit-content;
-    color: #212121;
-    border: 2px solid #172c50;
-    background-color: #ffffff;
-    padding: 0.5rem 2.8rem;
-    font-size: 1rem;
-  }
-
-  .checkout-section {
-    display: flex;
-    justify-content: flex-start;
-    align-items: center;
-    margin: 2rem 0;
-  }
-
-  footer {
-    display: block;
-    position: absolute;
-    bottom: 0%;
   }
 }
