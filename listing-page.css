@@ -32,7 +32,7 @@
 .single-items-container {
   flex-direction: row;
   flex-wrap: wrap;
-  justify-content: center;
+  justify-content: flex-start;
   align-items: space-between;
   width: 100%;
 }
@@ -68,6 +68,10 @@
 }
 .box {
   margin: 0;
+}
+
+.back-arrow {
+  cursor: pointer;
 }
 
 @media screen and (min-width: 768px) {

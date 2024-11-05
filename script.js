@@ -66,8 +66,6 @@ function checkValidation() {
   isCityOrState(billingCity);
   isCityOrState(billingState);
   isPincode(billingPinCode);
-  console.log(billingAddress);
-  console.log(billingCity);
 
   const cvv = document.querySelector("#cvv");
 
@@ -169,3 +167,8 @@ function emptyField() {
     input.value = "";
   });
 }
+
+const backPage = document.querySelector(".back-arrow");
+backPage.addEventListener("click", () => {
+  console.log("clicked");
+})
