@@ -66,8 +66,6 @@ function checkValidation() {
   isCityOrState(billingCity);
   isCityOrState(billingState);
   isPincode(billingPinCode);
-  console.log(billingAddress);
-  console.log(billingCity);
 
   const cvv = document.querySelector("#cvv");
 

@@ -61,7 +61,7 @@ body {
   padding: 1rem 0rem;
 }
 
-.item-name-flex {
+.item-name-cart-flex {
   display: flex;
   justify-content: space-between;
   overflow: hidden;
@@ -80,9 +80,9 @@ body {
   padding: 0.1rem;
 }
 
-.item-name {
+.item-name-cart {
   color: #212121;
-  font-size: 0.9rem;
+  font-size: 0.85rem;
   width: 50%;
   overflow: hidden;
   white-space: nowrap;
@@ -101,6 +101,13 @@ label {
   padding-right: 1rem;
 }
 
+.label-style {
+  position: absolute;
+  padding: 0;
+  pointer-events: none;
+}
+
+
 select {
   outline: none;
   appearance: none;
@@ -108,7 +115,19 @@ select {
   border: none;
   font-size: 1rem;
   padding-right: 0.8rem;
+  width: 100%;
+  margin: 0 !important;
+  padding: 1.1rem 1.7rem;
 }
+
+select:focus {
+  border-bottom: 0;
+}
+
+.quantity::after {
+  top: 45%;
+}
+
 
 .select {
   position: relative;
@@ -140,6 +159,14 @@ select {
   font-size: 0.85rem;
 }
 
+.select-box {
+  width: 4.5rem;
+}
+
+.select-box select {
+  margin-left: 1rem;
+}
+
 a:visited {
     color:#ffffff;
   }
@@ -164,8 +191,9 @@ footer {
   }
 
 
-  .item-name {
+  .item-name-cart {
     overflow: visible;
+    font-weight: 400 ;
   }
 
   .item-box {
@@ -239,6 +267,10 @@ footer {
   }
   .item-box {
     /* padding-left: 0.8rem; */
+  }
+
+  select {
+    padding: 0.5rem  0 0  1.7rem ;
   }
 
   body {

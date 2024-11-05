@@ -74,6 +74,7 @@ select {
   padding-left: 25%;
 }
 
+
 select:focus {
   border-bottom: 2px solid #172c50;
 }
@@ -82,11 +83,10 @@ select > option {
   color: #212121;
 }
 
-.sizes::after,.quantity::after {
+.sizes::after,
+.quantity::after {
   right: 2%;
 }
-
-
 
 .heading-des {
   margin-bottom: 1rem;
