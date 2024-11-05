@@ -11,6 +11,10 @@ body {
   background-color: #ffffff;
 }
 
+.shop-now a {
+  color: #212121 !important;
+}
+
 .overlay-no-scrolling {
   overflow: hidden;
 }
@@ -278,6 +282,10 @@ footer {
     justify-content: flex-start;
     align-items: center;
     margin: 2rem 0;
+  }
+
+  .shop-now {
+    color: #212121;
   }
 }
 
