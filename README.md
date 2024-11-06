@@ -1,9 +1,10 @@
 # SHOP-Polymer-Clone
 
-Building a clone of this website [SHOP Polymer](https://shop.polymer-project.org/).
-**Using HTMl,CSS,JavaScript**
+- Building a clone of this website [SHOP Polymer](https://shop.polymer-project.org/).
+- Access my clone website from here [SHOP Polymer Clone](https://home-shop-clone.vercel.app/index.html)
+- **Using HTMl,CSS,JavaScript**
 
-## This website should has 5 pages
+## This website has 5 pages
 
 1. Home Page
 2. Item listing page
@@ -11,7 +12,7 @@ Building a clone of this website [SHOP Polymer](https://shop.polymer-project.org
 4. Cart Page
 5. Checkout Page
 
-## Home Page
+## Home page
 
 1. Responsive navigation bar to navigate through the website
 2. Links to different variety of Clothes for Men's and Ladies
