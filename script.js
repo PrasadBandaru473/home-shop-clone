@@ -18,7 +18,6 @@ menuIcon.addEventListener("click", () => {
 
 const checkbox = document.querySelector("#billing-address");
 let hiddenInputs = document.querySelectorAll(".billing-class");
-// let checked = false;
 checkbox.addEventListener("click", (e) => {
   if (checkbox.checked) {
     hiddenInputs.forEach((input) => {
@@ -32,6 +31,7 @@ checkbox.addEventListener("click", (e) => {
 });
 
 function checkValidation() {
+
   const emailInput = document.querySelector("#email");
   if (emailInput.value === "" || !isEmail(emailInput.value)) {
     handleError(emailInput);
@@ -59,12 +59,12 @@ function checkValidation() {
   const billingState = document.querySelector("#billing-state");
   const billingPinCode = document.querySelector("#billing-pincode");
   isAddress(shippingAddress);
-  isCityOrState(shippingCity);
-  isCityOrState(shippingState);
-  isPincode(shippingPinCode);
   isAddress(billingAddress);
+  isCityOrState(shippingCity);
   isCityOrState(billingCity);
+  isCityOrState(shippingState);
   isCityOrState(billingState);
+  isPincode(shippingPinCode);
   isPincode(billingPinCode);
 
   const cvv = document.querySelector("#cvv");
@@ -78,6 +78,7 @@ function checkValidation() {
   const cardNumber = document.querySelector("#card-number");
   const cardName = document.querySelector("#card-name");
   isAddress(cardName);
+
   if(cardNumber.value === '' || isNaN(cardNumber.value) || cardNumber.value.length != 16) {
     handleError(cardNumber)
   }else {
@@ -103,10 +104,11 @@ function isEmail(email) {
 
 const checkoutForm = document.querySelector(".checkout-form");
 checkoutForm.addEventListener("change", (e) => {
-  if(e.target.classList.contains("checkbox-change")) return;
+  if (e.target.classList.contains("checkbox-change")) return;
   checkValidation();
-  e.preventDefault();
+  e.preventDefault(); // let checked = false;
 });
+
 checkoutForm.addEventListener("submit", (e) => {
   checkValidation();
   e.preventDefault();

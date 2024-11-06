@@ -40,6 +40,10 @@ body {
   padding: 1.6rem;
 }
 
+.cart {
+  color: #212121 !important;
+}
+
 .heading-div {
   display: flex;
   flex-direction: column;
