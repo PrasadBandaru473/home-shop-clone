@@ -22,9 +22,9 @@
 }
 
 .section-name {
-  margin: 0;
+  margin: 0.5rem;
   line-height: 1.9rem;
-  font-size: 0.9rem;
+  font-size: 1.15rem;
   font-weight: 400;
   color: #212121;
 }
@@ -90,11 +90,10 @@
 
   .single-item-box {
     width: 30%;
-    max-height: 100%;
   }
 
   .single-item-box img {
-    max-width: 70%;
+    max-width: 80%;
   }
   .single-item-name,
   .single-item-price {

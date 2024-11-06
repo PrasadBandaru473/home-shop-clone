@@ -46,6 +46,7 @@ body {
   justify-content: space-between;
   align-items: center;
   line-height: 1.5rem;
+  width: 100%;
 }
 
 .cart-heading {
@@ -83,7 +84,7 @@ body {
 .item-name-cart {
   color: #212121;
   font-size: 0.85rem;
-  width: 50%;
+  width: 70%;
   overflow: hidden;
   white-space: nowrap;
   text-overflow: ellipsis;
@@ -186,11 +187,6 @@ footer {
     font-size: 0;
   }
 
-  .cart {
-    margin-right: 1rem;
-  }
-
-
   .item-name-cart {
     overflow: visible;
     font-weight: 400 ;
@@ -264,9 +260,6 @@ footer {
     align-items: flex-start;
     gap: 0.2rem;
     margin-top: 0.5rem;
-  }
-  .item-box {
-    /* padding-left: 0.8rem; */
   }
 
   select {

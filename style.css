@@ -141,9 +141,9 @@ li {
   width: min(100%, 1440px);
 }
 
-.section-name {
-  margin: 1.42rem;
-  font-size: 1rem;
+.section-name-home {
+  margin: 1.8rem; 
+  font-size: 1.05rem;
   font-weight: 400;
 }
 
@@ -190,7 +190,7 @@ li {
 .shop-now {
   background: transparent;
   border: 2px solid #212121;
-  padding: 0.6rem 2.5rem;
+  padding: 0.5rem 2.7rem;
   text-align: center;
   font-size: 1rem;
   font-weight: 400;
