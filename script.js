@@ -9,29 +9,31 @@ document.addEventListener("click", (e) => {
   overLay.classList.add("hide");
   body.classList.remove("overlay-no-scrolling");
 });
-
-menuIcon.addEventListener("click", () => {
-  sideBar.classList.remove("hide");
-  overLay.classList.remove("hide");
-  body.classList.add("overlay-no-scrolling");
-});
+if (menuIcon !== null) {
+  menuIcon.addEventListener("click", () => {
+    sideBar.classList.remove("hide");
+    overLay.classList.remove("hide");
+    body.classList.add("overlay-no-scrolling");
+  });
+}
 
 const checkbox = document.querySelector("#billing-address");
 let hiddenInputs = document.querySelectorAll(".billing-class");
-checkbox.addEventListener("click", (e) => {
-  if (checkbox.checked) {
-    hiddenInputs.forEach((input) => {
-      input.classList.remove("hidden-inputs");
-    });
-  } else {
-    hiddenInputs.forEach((input) => {
-      input.classList.add("hidden-inputs");
-    });
-  }
-});
+if (checkbox !== null) {
+  checkbox.addEventListener("click", (e) => {
+    if (checkbox.checked) {
+      hiddenInputs.forEach((input) => {
+        input.classList.remove("hidden-inputs");
+      });
+    } else {
+      hiddenInputs.forEach((input) => {
+        input.classList.add("hidden-inputs");
+      });
+    }
+  });
+}
 
 function checkValidation() {
-
   const emailInput = document.querySelector("#email");
   if (emailInput.value === "" || !isEmail(emailInput.value)) {
     handleError(emailInput);
@@ -79,9 +81,13 @@ function checkValidation() {
   const cardName = document.querySelector("#card-name");
   isAddress(cardName);
 
-  if(cardNumber.value === '' || isNaN(cardNumber.value) || cardNumber.value.length != 16) {
-    handleError(cardNumber)
-  }else {
+  if (
+    cardNumber.value === "" ||
+    isNaN(cardNumber.value) ||
+    cardNumber.value.length != 16
+  ) {
+    handleError(cardNumber);
+  } else {
     handleSucess(cardNumber);
   }
 }
@@ -103,16 +109,18 @@ function isEmail(email) {
 }
 
 const checkoutForm = document.querySelector(".checkout-form");
-checkoutForm.addEventListener("change", (e) => {
-  if (e.target.classList.contains("checkbox-change")) return;
-  checkValidation();
-  e.preventDefault(); // let checked = false;
-});
+if (checkoutForm !== null) {
+  checkoutForm.addEventListener("change", (e) => {
+    if (e.target.classList.contains("checkbox-change")) return;
+    checkValidation();
+    e.preventDefault(); // let checked = false;
+  });
 
-checkoutForm.addEventListener("submit", (e) => {
-  checkValidation();
-  e.preventDefault();
-});
+  checkoutForm.addEventListener("submit", (e) => {
+    checkValidation();
+    e.preventDefault();
+  });
+}
 
 function isAddress(element) {
   if (
@@ -168,4 +176,25 @@ function emptyField() {
   inputs.forEach((input) => {
     input.value = "";
   });
+}
+
+const addToCart = document.querySelector(".add-to-cart");
+const addedToCartPopup = document.querySelector(".added-to-cart-wrapper");
+const removePopUp = document.querySelector(".remove-item");
+if(addToCart !== null) {
+
+  addToCart.addEventListener("click", () => {
+    addedToCartPopup.style.display = "flex";
+  });
+
+  document.addEventListener("click", (e) => {
+    if(!e.target.classList.contains("add-to-cart")) {
+      addedToCartPopup.style.display = "none";
+    }
+  });
+
+  removePopUp.addEventListener("click", () => {
+          addedToCartPopup.style.display = "none";
+  })
+
 }

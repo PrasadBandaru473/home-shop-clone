@@ -118,6 +118,7 @@ li {
   height: 20px;
   border-radius: 50%;
   background-color: #172c50;
+  pointer-events: none;
 }
 
 

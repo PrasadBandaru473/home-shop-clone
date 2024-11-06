@@ -10,6 +10,11 @@
 
 body {
   width: 100vw;
+  position: relative;
+}
+
+.overlay {
+  position: fixed;
 }
 
 
@@ -43,6 +48,8 @@ body {
 .cart {
   color: #212121 !important;
 }
+
+
 
 .heading-div {
   display: flex;
@@ -176,6 +183,7 @@ a:visited {
     color:#ffffff;
   }
 
+
 footer {
   position: absolute;
   bottom: 0;
@@ -253,6 +261,9 @@ footer {
     bottom: 0;
     visibility: visible;
   }
+
+
+
 }
 
 @media screen and (max-width: 320px) {
