@@ -12,16 +12,17 @@
 
 .checkout-heading-div {
   width: 100%;
+  margin-top: 1rem;
 }
 
 .checkout-heading {
   color: #212121;
   line-height: 1.8rem;
-  font-size: 0.9rem;
+  font-size: 1.1rem;
 }
 
 .checkout-heading-matter {
-  font-size: 0.7rem;
+  font-size: 0.74rem;
   color: #757575;
 }
 
@@ -289,13 +290,17 @@ input.filled + .label-change {
   font-size: 1rem;
 }
   .checkout-form {
-    min-height: 80vh;
+    min-height: 90vh;
     display: flex;
     justify-content: space-between;
   }
 
   .checkout-heading-div {
     margin-bottom: 2rem;
+  }
+
+  .checkout-heading {
+    margin-right: 1rem;
   }
 
   .left-form-desktop,

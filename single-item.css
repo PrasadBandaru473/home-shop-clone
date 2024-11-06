@@ -147,6 +147,7 @@ select > option {
 
 .remove-item {
   color: #212121;
+  cursor: pointer;
 }
 
 .cart-checkout-div {
