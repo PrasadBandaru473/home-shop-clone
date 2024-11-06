@@ -20,12 +20,6 @@ body {
 
 
 
-.header {
-  height: fit-content;
-  margin: 1.5rem 2rem;
-}
-
-
 .cart-home {
   color: #757575;
   display: flex;
@@ -197,6 +191,10 @@ footer {
     max-width: 0;
     max-height: 0;
     font-size: 0;
+  }
+
+  .cart-heading,.items-count {
+    margin-right: 0.6rem;
   }
 
   .item-name-cart {
