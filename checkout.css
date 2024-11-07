@@ -235,7 +235,7 @@ input.filled + .label-change {
   position: absolute;
   right: 0;
   width: 33%;
-  top: -28%;
+  top: -20%;
 }
 
 
@@ -318,6 +318,10 @@ input.filled + .label-change {
 
   .checkout-section {
     margin-top: 0;
+  }
+
+  .cvv {
+    top:-26%;
   }
 
   footer {
