@@ -2,6 +2,7 @@
 
 - Building a clone of this website [SHOP Polymer](https://shop.polymer-project.org/).
 - Access my clone website from here [SHOP Polymer Clone](https://home-shop-clone.vercel.app/index.html)
+- Also on GitHub Pages: [SHOP Polymer Clone](https://prasadbandaru473.github.io/home-shop-clone/)
 - **Using HTMl,CSS,JavaScript**
 
 ## This website has 5 pages
